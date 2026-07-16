@@ -33,7 +33,10 @@ AutoParts Hub is a front-end web application that simulates an online auto parts
 2. Open `index.html` in your browser — no build steps or server required
 
 ## 📸 Screenshots
-*(Add screenshots of your homepage, brands page, and admin dashboard here)*
+<img width="1917" height="980" alt="image" src="https://github.com/user-attachments/assets/6eb4a536-6d52-48e3-a308-67b671dac919" />
+<img width="1917" height="986" alt="image" src="https://github.com/user-attachments/assets/0536a69e-abe5-4294-b144-2aabc0375eea" />
+<img width="1917" height="983" alt="image" src="https://github.com/user-attachments/assets/ac03f312-017e-495b-863f-e4c095686c14" />
+
 
 ## 📖 About This Project
 Built as a coursework project for Web Application Development, focused on practicing responsive layout design, DOM manipulation, and front-end e-commerce UX patterns.
