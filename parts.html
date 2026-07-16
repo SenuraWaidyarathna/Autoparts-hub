@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - AutoParts Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#f4f5f7]">
+    <header class="bg-gray-900 text-white shadow-lg sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex flex-wrap justify-between items-center">
+            <a id="logo-link" href="index.html" class="flex items-center space-x-2">
+                <img src="logo_AutoPartsHub.jpg" alt="AutoParts Hub Logo" class="h-8 mr-2 rounded-logo" />
+                <span class="text-xl font-bold">AutoParts Hub</span>
+            </a>
+            
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="index.html" class="hover:text-blue-400 transition duration-300">Home</a>
+                <a href="parts.html" class="text-blue-400 font-bold transition duration-300">Parts</a>
+                <a href="brands.html" class="hover:text-blue-400 transition duration-300">Brands</a>
+                <a href="contact.html" class="hover:text-blue-400 transition duration-300">Contact</a>
+            </div>
+            <div class="flex items-center space-x-4">
+                <button id="cart-button" class="relative hover:text-blue-400 transition duration-300" aria-label="Open shopping cart">
+                    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.182 1.936.704 2.193m0 0a.75.75 0 101.06-1.06l-.704-.704z" />
+                    </svg>
+                    <span id="cart-count" class="absolute -top-1 -right-1 bg-red-600 text-white text-xs rounded-full h-4 w-4 flex items-center justify-center">0</span>
+                </button>
+                <button id="login-button" class="hidden md:block py-2 px-4 rounded-full bg-blue-600 hover:bg-blue-700 transition duration-300">Login</button>
+                
+                <button id="mobile-menu-button" class="md:hidden" aria-controls="mobile-menu" aria-expanded="false" aria-label="Toggle mobile menu">
+                    <svg class="h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                    </svg>
+                </button>
+            </div>
+        </nav>
+        
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-800 transition-all duration-500 ease-in-out">
+            <div class="flex flex-col p-4 space-y-2">
+                <a href="index.html" class="block px-4 py-2 hover:bg-gray-700 rounded-lg">Home</a>
+                <a href="parts.html" class="block px-4 py-2 hover:bg-gray-700 rounded-lg">Parts</a>
+                <a href="brands.html" class="block py-2 hover:bg-gray-700">Brands</a>
+                <a href="contact.html" class="block px-4 py-2 hover:bg-gray-700 rounded-lg">Contact</a>
+                <button id="mobile-login-button" class="w-full py-2 px-4 mt-2 rounded-full bg-blue-600 hover:bg-blue-700">Login</button>
+            </div>
+        </div>
+    </header>
+
+<main class="container mx-auto py-8 px-4 flex-grow">
+<div class="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://res.cloudinary.com/knfilters-com/image/upload/v1692056560/two_cabin_filters_woqazs.jpg" alt="Cabin Air Filter" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Cabin Air Filter</h3>
+  <p class="text-gray-600 mt-2">Keeps air inside the car fresh. (Brand New)</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.3,200</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300" data-name="Cabin Air Filter" data-price="3200">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://tse1.mm.bing.net/th/id/OIP.sEYxiybgE0xPIigzLHovlAHaHa?r=0&cb=thfc1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Engine Oil" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Engine Oil (4L Pack)</h3>
+  <p class="text-gray-600 mt-2">High-performance synthetic oil. (High-quality)</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.12,500</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300" data-name="Engine Oil" data-price="12500">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://rennlist.com/forums/attachments/parts-marketplace/1082979d1471973961-brembo-front-brake-drilled-rotors-355x32-porsche-911-993-20160823_103013.jpg" alt="Brake Disc Set" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Brake Disc Set</h3>
+  <p class="text-gray-600 mt-2">Precision rotors for strong braking. (Brand New)</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.29,900</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300" data-name="Brake Disc Set" data-price="29900">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://th.bing.com/th/id/R.75b5d509ecabe65025163a6a3f4ea7c5?rik=rILaDW5zj3dfQw&riu=http%3a%2f%2f2.bp.blogspot.com%2f-PtcHykqcU9s%2fUKu9UPB_ebI%2fAAAAAAAABEA%2fg2SDlTukotw%2fs1600%2f20121120_003239.jpg&ehk=6gLsrXsqK4nG8cYo0yfEBxdETbpdIvT%2f5dMIc5%2b07XI%3d&risl=&pid=ImgRaw&r=0" alt="Radiator Hose Kit" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Radiator Hose Kit</h3>
+  <p class="text-gray-600 mt-2">Durable hoses for cooling system. (Brand New)</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.6,800</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300" data-name="Radiator Hose Kit" data-price="6800">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://sheikhautos.com/wp-content/uploads/2022/09/Untitled-1.jpg" alt="Suspension Arm" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Suspension Arm</h3>
+  <p class="text-gray-600 mt-2">Improves handling and stability. (Brand New)</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.18,200</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300" data-name="Suspension Arm" data-price="18200">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://img.ricardostatic.ch/images/a2f74f61-949b-4f64-bace-9bfb505ab0c9/t_1800x1350/ferrari-starter-motor-motorino-avviamento-originale-ferrari" alt="Starter Motor" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Starter Motor</h3>
+  <p class="text-gray-600 mt-2">Reliable engine starting power. (Brand New)</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.32,500</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300" data-name="Starter Motor" data-price="32500">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://tse3.mm.bing.net/th/id/OIP.ifHVmrWyC6WFu_8GwbV-9gHaFh?r=0&cb=thfc1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Water Pump" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Water Pump</h3>
+  <p class="text-gray-600 mt-2">Maintains engine cooling efficiency. (Brand New)</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.21,700</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300" data-name="Water Pump" data-price="21700">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://reduxracing.com/cdn/shop/products/PXL_20221004_031551611_1400x.jpg?v=1708077962" alt="Throttle Body" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Throttle Body</h3>
+  <p class="text-gray-600 mt-2">Controls airflow for smooth performance.</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.35,000</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300" data-name="Throttle Body" data-price="35000">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://www.americantrucks.com/image/sierra1500-8-piece-fuel-injector-set-fia60337.S181872.jpg" alt="Fuel Injector Set" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Fuel Injector Set</h3>
+  <p class="text-gray-600 mt-2">Ensures efficient fuel delivery. (Brand New)</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.42,000</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300" data-name="Fuel Injector Set" data-price="42000">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://i5.walmartimages.com/seo/Compatible-with-Mercedes-3-0L-V6-OM642-Engine-Cylinder-Head-Gasket-Piston-Timing-Chain-Crankshaft-Kit-Replacement_87d18546-775b-4735-aeed-875cd0476a34.5813a3d8864d237f4a56ee23f894b1ec.jpeg" alt="Head Gasket" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Head Gasket</h3>
+  <p class="text-gray-600 mt-2">Seals engine block for proper compression.</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.9,500</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300" data-name="Head Gasket" data-price="9500">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://m.media-amazon.com/images/I/611WBwqMvHL.jpg" alt="Battery (12V)" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Car Battery (12V)</h3>
+  <p class="text-gray-600 mt-2">Reliable starting power with long battery life.</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.34,000</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300"data-name="Battery (12V)" data-price="34000">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://tse3.mm.bing.net/th/id/OIP.piJMSBKZWIY0CCEFHFKbeAHaEY?r=0&cb=thfc1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Timing Belt" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Timing Belt</h3>
+  <p class="text-gray-600 mt-2">Keeps engine valves in sync. (Brand New)</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.14,800</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300" data-name="Timing Belt" data-price="14800">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://tse2.mm.bing.net/th/id/OIP.nJikR3d6ktg1PggJFXailQHaHa?r=0&cb=thfc1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Fuel Pump" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Fuel Pump</h3>
+  <p class="text-gray-600 mt-2">Ensures consistent fuel delivery to the engine.</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.22,500</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300"data-name="Fuel Pump" data-price="22500">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://s3.amazonaws.com/images.ecwid.com/images/40915468/3262966816.jpg" alt="Spark Plug Set" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Spark Plug Socket Set</h3>
+  <p class="text-gray-600 mt-2">Delivers reliable ignition performance. (Brand New)</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.3,900</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300" data-name="Spark Plug Set" data-price="3900">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://cdn.hswstatic.com/gif/alternator-update3-1.jpg" alt="Alternator" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Alternator</h3>
+  <p class="text-gray-600 mt-2">Keeps your battery charged and electronics powered.</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.48,000</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300"data-name="Alternator" data-price="48000">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://tse3.mm.bing.net/th/id/OIP.MwrFIzTiIfNv9B0F87wWBAHaE8?r=0&cb=thfc1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Radiator" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Radiator</h3>
+  <p class="text-gray-600 mt-2">Efficient cooling for engine protection.</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.39,900</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300"data-name="Radiator" data-price="39900">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://www.autoware.com.au/wp-content/uploads/2022/09/YU6pperQ-1536x1024.jpeg" alt="Exhaust Muffler" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Exhaust Muffler</h3>
+  <p class="text-gray-600 mt-2">Reduces noise and improves exhaust flow.</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.25,500</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300"data-name="Exhaust Muffler" data-price="25500">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://i.etsystatic.com/41167108/c/1536/1536/0/350/il/94d0e7/6091955220/il_800x800.6091955220_cxus.jpg" alt="Air Intake Kit" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Air Intake Kit</h3>
+  <p class="text-gray-600 mt-2">Boosts engine airflow and performance.</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.22,500</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300" data-name="Air Intake Kit" data-price="22500">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://store.27won.com/images/detailed/17/3_in_ch_true_exhasut_for_FK8.jpg" alt="Exhaust Muffler" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Exhaust Muffler</h3>
+  <p class="text-gray-600 mt-2">Reduces noise & improves exhaust flow.</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.18,900</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300" data-name="Exhaust Muffler" data-price="18900">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://st.hotrod.com/uploads/sites/21/2018/02/007-big-block-540-BluePrint-Twin-Turbo-Dyno.jpg" alt="Turbocharger Kit" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Turbocharger Kit</h3>
+  <p class="text-gray-600 mt-2">Boosts horsepower and performance.</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.120,000</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300"data-name="Turbocharger Kit" data-price="120000">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://th.bing.com/th/id/R.11d27c4a84d586367b86ce511db8f620?rik=kVWhicpaUDuwMg&riu=http%3a%2f%2fwww.radiator.com%2fContent%2fimages%2fbig_rad.png&ehk=5tVoO%2f7HIv6wK5qQEfVsd%2bIBBpmjEIwyCFhXLhIqG4c%3d&risl=1&pid=ImgRaw&r=0" alt="Radiator" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Radiator</h3>
+  <p class="text-gray-600 mt-2">Keeps the engine cool & efficient. (Brand New)</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.37,500</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300" data-name="Radiator" data-price="37500">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://cdn.autostyle.co.za/wp-content/uploads/2024/06/26174425/Clutch-Kit-alt.jpg" alt="Clutch Kit" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Clutch Kit</h3>
+  <p class="text-gray-600 mt-2">Smooth gear shifting and reliable performance.</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.45,000</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300"data-name="Clutch Kit" data-price="45000">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://tse4.mm.bing.net/th/id/OIP.hpi30S80j-L0thipI3sh4QHaHa?r=0&cb=thfc1&w=512&h=512&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Turbocharger" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Turbocharger</h3>
+  <p class="text-gray-600 mt-2">Boosts engine power & efficiency.</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.165,000</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300" data-name="Turbocharger" data-price="165000">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://versusbeda.com/wp-content/uploads/2023/05/the-ultimate-yss-shock-absorber-review-elevate-your-ride.jpg" alt="Shock Absorber Set" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Shock Absorber Set</h3>
+  <p class="text-gray-600 mt-2">Improves ride comfort and handling.</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.28,500</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300"data-name="Shock Absorber Set" data-price="28500">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://m.media-amazon.com/images/I/81DjzIL8h8L._AC_SL1500_.jpg" alt="Clutch Kit" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Clutch Kit</h3>
+  <p class="text-gray-600 mt-2">Smooth gear shifting & durability.</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.48,000</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300" data-name="Clutch Kit" data-price="48000">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://m.media-amazon.com/images/I/81LwuP5lFoL._AC_SL1500_.jpg" alt="Shock Absorber Set" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Shock Absorber Set</h3>
+  <p class="text-gray-600 mt-2">Ensures comfort & ride stability.</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.33,000</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300" data-name="Shock Absorber Set" data-price="33000">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://m.media-amazon.com/images/I/71KnWmgCnKL._AC_SL1500_.jpg" alt="Drive Shaft" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Drive Shaft</h3>
+  <p class="text-gray-600 mt-2">Transfers power from engine to wheels.</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.56,000</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300" data-name="Drive Shaft" data-price="56000">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://m.media-amazon.com/images/I/71NZhTstszL._AC_SL1500_.jpg" alt="CV Joint" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">CV Joint</h3>
+  <p class="text-gray-600 mt-2">Ensures smooth wheel rotation.</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.19,400</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300" data-name="CV Joint" data-price="19400">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://filebroker-cdn.lazada.com.ph/kf/S8115a6a367034e9d97f7af24daaeaad06.jpg" alt="Spark Plug Set" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Spark Plug Set</h3>
+  <p class="text-gray-600 mt-2">Improves engine ignition and fuel efficiency.</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.3,800</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300"data-name="Spark Plug Set" data-price="3800">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://m.media-amazon.com/images/I/81lgvBlhzvL._AC_SL1500_.jpg" alt="Wheel Bearing" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Wheel Bearing</h3>
+  <p class="text-gray-600 mt-2">Supports smooth wheel rotation.</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.12,800</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300" data-name="Wheel Bearing" data-price="12800">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://m.media-amazon.com/images/I/81rdH25ED7L._AC_SL1500_.jpg" alt="Fuel Pump" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Fuel Pump</h3>
+  <p class="text-gray-600 mt-2">Supplies fuel to the engine.</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.27,600</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300" data-name="Fuel Pump" data-price="27600">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://daganghalal.blob.core.windows.net/42868/Product/oil-filter-replacement-1706498832374.jpg" alt="Oil Filter" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">OEM Oil Filter</h3>
+  <p class="text-gray-600 mt-2">Ensures engine longevity with premium filtration.</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.4,600</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300" data-name="OEM Oil Filter" data-price="15.50">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://m.media-amazon.com/images/I/81s2wA6JXvL._AC_SL1500_.jpg" alt="Oxygen Sensor" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Oxygen Sensor</h3>
+  <p class="text-gray-600 mt-2">Monitors exhaust gases for efficiency.</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.9,800</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300" data-name="Oxygen Sensor" data-price="9800">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://m.media-amazon.com/images/I/81QF1hLfxCL._AC_SL1500_.jpg" alt="Catalytic Converter" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Catalytic Converter</h3>
+  <p class="text-gray-600 mt-2">Reduces vehicle emissions effectively.</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.62,000</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300" data-name="Catalytic Converter" data-price="62000">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://m.media-amazon.com/images/I/81yI4RXl6JL._AC_SL1500_.jpg" alt="Power Steering Pump" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Power Steering Pump</h3>
+  <p class="text-gray-600 mt-2">Ensures smooth steering operation.</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.34,500</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300" data-name="Power Steering Pump" data-price="34500">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://procarreviews.com/wp-content/uploads/2017/03/Best-Brake-Pads-Front-and-Rear-e1489071676608.jpg" alt="Brake Pad" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Performance Brake Pads</h3>
+  <p class="text-gray-600 mt-2">High-quality ceramic pads for superior stopping power.</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.15,000</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300" data-name="Performance Brake Pads" data-price="49.99">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://m.media-amazon.com/images/I/81UjB9XlN5L._AC_SL1500_.jpg" alt="AC Compressor" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">AC Compressor</h3>
+  <p class="text-gray-600 mt-2">Keeps your cabin cool and comfortable.</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.52,000</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300" data-name="AC Compressor" data-price="52000">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://m.media-amazon.com/images/I/71bZDrsZtML._AC_SL1500_.jpg" alt="Fog Light Kit" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Fog Light Kit</h3>
+  <p class="text-gray-600 mt-2">Improves visibility in foggy weather.</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.14,300</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300" data-name="Fog Light Kit" data-price="14300">Add to Cart</button>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
+  <img src="https://th.bing.com/th/id/R.43e6412c1c1bf9818d267433fc33d753?rik=Fkrpviugr%2btYIg&riu=http%3a%2f%2fwww.autoaccessoriesgarage.com%2fimg%2fgroup%2fmain%2f21%2f2195_1_lg.jpg&ehk=N7tgUk%2fu9YrrwCIljBCO1iPwDpi1Xai%2fhwDrEvzHDS8%3d&risl=&pid=ImgRaw&r=0" alt="Air Filter" class="w-full h-48 object-cover rounded-xl mb-4">
+  <h3 class="text-xl font-bold">Air Filter</h3>
+  <p class="text-gray-600 mt-2">Keeps your engine clean and running smoothly.</p>
+  <span class="text-2xl font-bold text-blue-600 mt-4">Rs.2,900</span>
+  <button class="add-to-cart-button mt-6 w-full py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300"data-name="Air Filter" data-price="2900">Add to Cart</button>
+</div>
+
+</div>
+</main>
+<footer class="bg-gray-900 text-white text-center py-4 px-4 md:px-0 mt-8">
+            <div class="container mx-auto">
+                <p>&copy; 2025 AutoParts Hub. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+    
+    <div id="brand-modal" class="modal">
+        <div class="modal-content bg-white rounded-lg shadow-xl animate-slide-in">
+            <div class="flex justify-between items-center border-b pb-2 mb-4">
+                <h3 id="modal-brand-name" class="text-2xl font-bold">Brand Name</h3>
+                <button id="close-brand-modal" class="text-gray-500 hover:text-gray-700 text-3xl">&times;</button>
+            </div>
+            <div id="modal-content" class="text-center">
+                <img id="modal-brand-logo" src="" alt="Brand Logo" class="mx-auto w-32 h-32 rounded-full object-contain mb-4">
+                <p id="modal-brand-description" class="text-gray-600 mb-4">
+                    Explore a wide range of parts from <span id="brand-name-in-text"></span>, a leader in automotive innovation.
+                </p>
+                <a href="#" id="view-all-products" class="mt-4 py-2 px-6 rounded-full bg-blue-600 text-white font-semibold hover:bg-blue-700 transition duration-300">
+                    View All Products
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
