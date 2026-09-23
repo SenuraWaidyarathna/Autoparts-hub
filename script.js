@@ -168,5 +168,19 @@ document.addEventListener('DOMContentLoaded', () => {
         const isExpanded = mobileMenuButton.getAttribute('aria-expanded') === 'true';
         mobileMenuButton.setAttribute('aria-expanded', !isExpanded);
         mobileMenu.classList.toggle('hidden');
+
+    // filter.js — live search for the parts catalog
+  function filterParts() {
+       const query = document.getElementById("searchInput").value.toLowerCase();
+       const items = document.querySelectorAll(".part-card");
+
+  items.forEach(item => {
+       const name = item.querySelector(".part-name").textContent.toLowerCase();
+       item.style.display = name.includes(query) ? "" : "none";
+  });
+}
+
+  document.getElementById("searchInput")
+       .addEventListener("input", filterParts);
     });
 });
