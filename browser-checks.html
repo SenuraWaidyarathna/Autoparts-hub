@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Browser checks · AutoParts Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <p class="eyebrow">AutoParts Hub / Quality checks</p>
+    <h1>Browser checks</h1>
+    <p>These checks interact with the actual pages inside a small browser frame. They leave the cart untouched and use fictional enquiry text.</p>
+    <ol id="report" aria-live="polite"></ol>
+    <p id="outcome" role="status">Running checks…</p>
+    <p><a href="index.html">Back to the storefront</a></p>
+    <iframe title="Test viewport" width="360" height="520" style="max-width:100%;border:0;margin-top:1rem"></iframe>
+  </main>
+  <script type="module">
+    const frame = document.querySelector('iframe')
+    const report = document.getElementById('report')
+    const outcome = document.getElementById('outcome')
+    const page = () => frame.contentDocument
+    const get = id => page().getElementById(id)
+    function check(condition, description) {
+      if (!condition) throw new Error(description)
+      const item = document.createElement('li')
+      item.textContent = 'Passed · ' + description
+      report.append(item)
+    }
+    function load(path) {
+      return new Promise((resolve, reject) => {
+        const timer = setTimeout(() => reject(new Error('Loading ' + path)), 10000)
+        frame.onload = () => { clearTimeout(timer); resolve() }
+        frame.src = path + '?checks=3'
+      })
+    }
+    try {
+      await load('parts.html')
+      const form = get('filters')
+      const count = () => get('catalogue').childElementCount
+      check(count() === 51, 'The full catalogue renders')
+      check(page().documentElement.scrollWidth <= page().documentElement.clientWidth, 'Catalogue fits the narrow viewport')
+      form.elements.q.value = 'timing belt'
+      form.elements.q.dispatchEvent(new Event('input', { bubbles: true }))
+      check(count() === 2, 'Same-name products have two cards')
+      form.querySelector('[type=reset]').click()
+      check(count() === 51 && !form.elements.q.value, 'Clear restores the text search and results')
+      form.elements.category.value = 'Brakes'
+      form.elements.category.dispatchEvent(new Event('input', { bubbles: true }))
+      check(count() === 3, 'Category selection reduces results')
+      form.reset()
+      check(count() === 51 && !form.elements.category.value, 'Reset restores all categories')
+      await load('contact.html')
+      get('item').value = 'AP-1002'
+      get('question').value = 'Example question'
+      get('enquiry').requestSubmit()
+      const text = get('preview').textContent
+      check(text.includes('AP-1002') && text.includes('Example question'), 'Preview shows both fields locally')
+      check(page().documentElement.scrollWidth <= page().documentElement.clientWidth, 'Enquiry fits the narrow viewport')
+      await load('brands.html')
+      get('brands').querySelector('button').click()
+      check(get('brand').open && get('brand-name').textContent === 'Toyota', 'Brand details open')
+      get('brand').close()
+      await load('index.html')
+      check(get('featured').childElementCount === 8, 'Homepage shows eight picks')
+      check(page().documentElement.scrollWidth <= page().documentElement.clientWidth, 'Homepage fits the narrow viewport')
+      outcome.textContent = 'All browser checks passed.'
+    } catch (error) {
+      outcome.textContent = 'Failed · ' + error.message
+    }
+  </script>
+</body>
+</html>

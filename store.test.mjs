@@ -87,7 +87,7 @@ test('each page has one copy of each shared control and its own page hook', () =
     assert.equal(new Set(ids).size, ids.length, page)
     for (const id of ['cart', 'items', 'review', 'total', 'receipt', 'open-cart', 'count',
       'notice', 'storage-warning', hook]) assert.ok(ids.includes(id), page + ' lacks ' + id)
-    assert.match(html, /<script type="module" src="script.js"><\/script>/)
+    assert.match(html, /<script type="module" src="script\.js\?v=\d+"><\/script>/)
     assert.doesNotMatch(html, /mailto:|@gmail|data-price=/)
   }
 })

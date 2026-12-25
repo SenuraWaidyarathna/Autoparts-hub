@@ -114,7 +114,14 @@ function catalogue(form) {
   }
   form.addEventListener('submit', event => { event.preventDefault(); filter() })
   form.addEventListener('input', filter)
-  form.addEventListener('reset', () => queueMicrotask(filter))
+  // The native reset event fires before the browser restores control values.
+  form.addEventListener('reset', event => {
+    event.preventDefault()
+    q.value = ''
+    category.value = ''
+    order.value = ''
+    filter()
+  })
   filter()
 }
 

@@ -32,7 +32,9 @@ No package installation, database, credentials or third-party scripts required.
 
 With Node.js 22 or later, run `npm test`. The suite checks SKU integrity, prices, quantities, malformed storage, sorting, filtering and the shared HTML controls. It does not simulate a full browser.
 
-For a browser check, use the keyboard to open and dismiss both dialogs with Escape. Try a narrow viewport, a search with no matches and a browser with storage disabled. Confirm that the dashboard totals update after removing a line.
+Open [the browser checks](https://senurawaidyarathna.github.io/Autoparts-hub/browser-checks.html) to exercise the real pages in a 360px frame. The checks cover filter reset, local enquiry preview, brand dialogs and narrow layouts.
+
+For manual review, use the keyboard to open and dismiss both dialogs with Escape. Try a narrow viewport, a search with no matches and a browser with storage disabled. Confirm that the dashboard totals update after removing a line.
 
 ## Scope and limitations
 
