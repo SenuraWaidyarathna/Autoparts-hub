@@ -1,9 +1,13 @@
 # AutoParts Hub
 
+[**Open the live demo ↗**](https://senurawaidyarathna.github.io/Autoparts-hub/) · [Test runs](https://github.com/SenuraWaidyarathna/Autoparts-hub/actions/workflows/storefront.yml)
+
 A five-page storefront for browsing auto parts, comparing sample prices in Sri Lankan rupees and building a parts list. This started as my Web Application Development coursework at SLIIT City Uni.
 
 **Vanilla JavaScript · HTML · CSS · Node.js test runner**  
 No package installation, database, credentials or third-party scripts required.
+
+[![AutoParts Hub homepage with a brake rotor illustration and workshop picks priced in LKR](storefront.jpg)](https://senurawaidyarathna.github.io/Autoparts-hub/)
 
 ## Try the cart
 

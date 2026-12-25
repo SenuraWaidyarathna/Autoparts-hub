@@ -1,3 +1,4 @@
+import { bindEnquiry } from './enquiry.js'
 import { parts, brands } from './catalogue.js'
 import { limit, money, restore, search, setQuantity, storageKey, summary } from './store.js'
 
@@ -167,13 +168,4 @@ if (get('breakdown')) {
     get('breakdown').append(row)
   }
 }
-if (get('enquiry')) {
-  get('enquiry').addEventListener('submit', event => {
-    event.preventDefault()
-    const { item, question } = event.currentTarget.elements
-    const message = question.value.trim()
-    get('preview').textContent = message
-      ? 'Preview only · Nothing sent\n' + item.value.trim() + '\n' + message
-      : 'Enter a question to see a preview.'
-  })
-}
+if (get('enquiry')) bindEnquiry(get('enquiry'))

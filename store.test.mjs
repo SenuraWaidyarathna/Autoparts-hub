@@ -1,3 +1,4 @@
+import { bindEnquiry } from './enquiry.js'
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
@@ -89,4 +90,20 @@ test('each page has one copy of each shared control and its own page hook', () =
     assert.match(html, /<script type="module" src="script.js"><\/script>/)
     assert.doesNotMatch(html, /mailto:|@gmail|data-price=/)
   }
+})
+
+test('enquiry preview handles the built-in item method and never submits', () => {
+  const fields = { item: { value: ' AP-1002 ' }, question: { value: ' Two-pack? ' }, preview: {} }
+  let submit
+  let prevented = false
+  bindEnquiry({
+    elements: { item() {}, namedItem: id => fields[id] },
+    addEventListener(type, callback) {
+      assert.equal(type, 'submit')
+      submit = callback
+    }
+  })
+  submit({ preventDefault() { prevented = true } })
+  assert.equal(prevented, true)
+  assert.equal(fields.preview.textContent, 'Preview only · Nothing sent\nAP-1002\nTwo-pack?')
 })
