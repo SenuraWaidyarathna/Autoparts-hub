@@ -1,0 +1,11 @@
+{
+  "name": "autoparts-hub",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --check script.js && node --test store.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

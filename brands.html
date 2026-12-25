@@ -1,143 +1,56 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AutoParts Hub | Brands</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AutoParts Hub • Brands. A student-built auto parts storefront demo with sample LKR prices.">
+  <title>Brands · AutoParts Hub</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="script.js"></script>
 </head>
-<body class="bg-[#f4f5f7]">
-    <div class="min-h-screen flex flex-col">
-        <header class="bg-gray-900 text-white shadow-lg sticky top-0 z-50">
-            <nav class="container mx-auto py-4 px-4 md:px-0 flex flex-wrap justify-between items-center">
-                <a id="logo-link" href="index.html" class="flex items-center space-x-2">
-                    <img src="logo_AutoPartsHub.jpg" alt="AutoParts Hub Logo" class="h-8 mr-2 rounded-logo" />
-                    <span class="text-xl font-bold">AutoParts Hub</span>
-                </a>
-                
-                <div class="hidden md:flex items-center space-x-6">
-                    <a href="index.html" class="hover:text-blue-400 transition duration-300">Home</a>
-                    <a href="parts.html" class="hover:text-blue-400 transition duration-300">Parts</a>
-                    <a href="brands.html" class="text-blue-400 font-bold transition duration-300">Brands</a>
-                    <a href="contact.html" class="hover:text-blue-400 transition duration-300">Contact</a>
-                </div>
-                <div class="flex items-center space-x-4">
-                    <button id="cart-button" class="relative hover:text-blue-400 transition duration-300">
-                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.19.897.707.897H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
-                        </svg>
-                        <span id="cart-count" class="absolute -top-1 -right-1 bg-red-600 text-white text-xs rounded-full h-4 w-4 flex items-center justify-center">0</span>
-                    </button>
-                    <button id="login-button" class="hidden md:block py-2 px-4 rounded-full bg-blue-600 hover:bg-blue-700 transition duration-300">Login</button>
-                    <button id="mobile-login-button" class="block md:hidden py-2 px-4 rounded-full bg-blue-600 hover:bg-blue-700 transition duration-300">Login</button>
-                    <button id="mobile-menu-button" class="text-white block md:hidden">
-                        <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
-                        </svg>
-                    </button>
-                </div>
-            </nav>
-        </header>
-        <div id="mobile-menu" class="hidden md:hidden bg-gray-800 text-white p-4">
-            <a href="index.html" class="block py-2 hover:bg-gray-700">Home</a>
-            <a href="parts.html" class="block py-2 hover:bg-gray-700">Parts</a>
-            <a href="brands.html" class="block py-2 hover:bg-gray-700">Brands</a>
-            <a href="contact.html" class="block px-4 py-2 hover:bg-gray-700 rounded-lg">Contact</a>
-        </div>
-        <main class="container mx-auto py-8 px-4 flex-grow">
-            <h2 class="text-4xl font-bold text-gray-800 mb-8 text-center">Our Trusted Brands</h2>
-            <div class="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-
-                <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
-                    <img src="https://tse4.mm.bing.net/th/id/OIP.RCQd55B4HOzFFBONdC0CwAHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Drive Shaft" class="w-full h-48 object-cover rounded-xl mb-4">
-                    <h3 class="text-xl font-bold">Toyota</h3>
-                </div>
-
-                <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
-                    <img src="https://wallpaperaccess.com/full/2377068.jpg" alt="Drive Shaft" class="w-full h-48 object-cover rounded-xl mb-4">
-                    <h3 class="text-xl font-bold">Nissan</h3>
-                </div>
-
-                <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
-                    <img src="https://th.bing.com/th/id/R.e00c2d15540088f34f85e926c173763a?rik=oC6hDyvit0p4ug&riu=http%3a%2f%2fgetwallpapers.com%2fwallpaper%2ffull%2f6%2fd%2f6%2f804010-download-bmw-logo-wallpapers-1920x1080.jpg&ehk=k2PPADCfoxuiHDH8BvuHZwLSnLisHXchBJwk5FTUdDw%3d&risl=&pid=ImgRaw&r=0" alt="Drive Shaft" class="w-full h-48 object-cover rounded-xl mb-4">
-                    <h3 class="text-xl font-bold">BMW</h3>
-                </div>
-
-                <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
-                    <img src="https://th.bing.com/th/id/R.2be3b6edcf66fc1c8851fa4a17b98ec5?rik=tRtEAA%2by2o3N3g&riu=http%3a%2f%2fgetwallpapers.com%2fwallpaper%2ffull%2f0%2fd%2fb%2f1298537-mercedes-benz-logo-wallpaper-1920x1080-notebook.jpg&ehk=b8oNRxy8RpOiQhLWxicFaMyRRagYktBb9O4rqxNisRE%3d&risl=&pid=ImgRaw&r=0" alt="Drive Shaft" class="w-full h-48 object-cover rounded-xl mb-4">
-                    <h3 class="text-xl font-bold">Mercedes-Benz</h3>
-                </div>
-
-                <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
-                    <img src="https://th.bing.com/th/id/R.e487a2fd801488893956010eb2381568?rik=EFqCU04WH%2fiytA&pid=ImgRaw&r=0" alt="Drive Shaft" class="w-full h-48 object-cover rounded-xl mb-4">
-                    <h3 class="text-xl font-bold">Porsche</h3>
-                </div>
-
-                <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
-                    <img src="https://a-static.besthdwallpaper.com/lamborghini-logo-wallpaper-1920x1080-85719_48.jpg" alt="Drive Shaft" class="w-full h-48 object-cover rounded-xl mb-4">
-                    <h3 class="text-xl font-bold">Lamborghini</h3>
-                </div>
-
-                <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
-                    <img src="https://tse2.mm.bing.net/th/id/OIP.bpoKx4OJP6s0TylGERPugAHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Drive Shaft" class="w-full h-48 object-cover rounded-xl mb-4">
-                    <h3 class="text-xl font-bold">Honda</h3>
-                </div>
-
-                <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
-                    <img src="https://wallpaperaccess.com/full/2628320.jpg" alt="Drive Shaft" class="w-full h-48 object-cover rounded-xl mb-4">
-                    <h3 class="text-xl font-bold">Subaru</h3>
-                </div>
-
-                <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
-                    <img src="https://wallpaperbat.com/img/30196-mitsubishi-3d-logo-animation-3d-motion-graphics-3ds-max.jpg" alt="Drive Shaft" class="w-full h-48 object-cover rounded-xl mb-4">
-                    <h3 class="text-xl font-bold">Mitsubishi</h3>
-                </div>
-
-                <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
-                    <img src="https://th.bing.com/th/id/R.1ff8a89d70d6d9b6cf48e9e5fae6ae76?rik=3kk3ESKnYx1gOw&riu=http%3a%2f%2fwww.pixelstalk.net%2fwp-content%2fuploads%2f2016%2f03%2fAudi-Logo-Wallpaper-HD-background.jpg&ehk=SYWBlVRtF38wcdMX8gqobiPpbe%2fEreGGMv9TRHzhX2A%3d&risl=&pid=ImgRaw&r=0" alt="Drive Shaft" class="w-full h-48 object-cover rounded-xl mb-4">
-                    <h3 class="text-xl font-bold">Audi</h3>
-                </div>
-
-                <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
-                    <img src="https://th.bing.com/th/id/R.3fb707568e3bab718a84a080b6c92420?rik=4dkjcUA8un17Vg&pid=ImgRaw&r=0" alt="Drive Shaft" class="w-full h-48 object-cover rounded-xl mb-4">
-                    <h3 class="text-xl font-bold">Tesla</h3>
-                </div>
-
-                <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transform transition duration-300 hover:scale-105">
-                    <img src="https://tse2.mm.bing.net/th/id/OIP.MZEP1_yX7zxK1nEuVIiQbwHaFj?r=0&cb=thfc1&pid=ImgDet&w=474&h=355&rs=1&o=7&rm=3" alt="Drive Shaft" class="w-full h-48 object-cover rounded-xl mb-4">
-                    <h3 class="text-xl font-bold">Suzuki</h3>
-                </div>
-
-            </div>
-        </main>
-        
-        <footer class="bg-gray-900 text-white text-center py-4 px-4 md:px-0 mt-8">
-            <div class="container mx-auto">
-                <p>&copy; 2025 AutoParts Hub. All rights reserved.</p>
-            </div>
-        </footer>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="logo" href="index.html"><i aria-hidden="true"></i>AutoParts<span>Hub</span></a>
+      <nav aria-label="Site">
+        <a href="index.html">Home</a>
+        <a href="parts.html">Parts</a>
+        <a href="brands.html" aria-current="page">Brands</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin.html">Dashboard</a>
+      </nav>
+      <button id="open-cart" aria-haspopup="dialog">Cart <b id="count">0</b></button>
     </div>
-    
-    <div id="brand-modal" class="modal">
-        <div class="modal-content bg-white rounded-lg shadow-xl animate-slide-in">
-            <div class="flex justify-between items-center border-b pb-2 mb-4">
-                <h3 id="modal-brand-name" class="text-2xl font-bold">Brand Name</h3>
-                <button id="close-brand-modal" class="text-gray-500 hover:text-gray-700 text-3xl">&times;</button>
-            </div>
-            <div id="modal-content" class="text-center">
-                <img id="modal-brand-logo" src="" alt="Brand Logo" class="mx-auto w-32 h-32 rounded-full object-contain mb-4">
-                <p id="modal-brand-description" class="text-gray-600 mb-4">
-                    Explore a wide range of parts from <span id="brand-name-in-text"></span>, a leader in automotive innovation.
-                </p>
-                <a href="#" id="view-all-products" class="mt-4 py-2 px-6 rounded-full bg-blue-600 text-white font-semibold hover:bg-blue-700 transition duration-300">
-                    View All Products
-                </a>
-            </div>
-        </div>
-    </div>
-
-    <script src="script.js"></script>
+  </header>
+  <main class="wrap" id="main">
+    <noscript>Enable JavaScript and use the local server described in the README to browse the catalogue.</noscript>
+    <p class="eyebrow">Parts desk / 02</p>
+    <h1>Vehicle brands</h1>
+    <p>Choose a make to see example models and what to check before ordering. This demo does not verify compatibility.</p>
+    <div id="brands" class="grid"></div>
+    <dialog id="brand" aria-labelledby="brand-name">
+      <form method="dialog" class="row"><h2 id="brand-name"></h2><button>Close</button></form>
+      <p id="models"></p>
+      <p>Model year, trim and engine type can change which part fits. Confirm the original part number with your supplier.</p>
+      <a href="parts.html" class="cta">See all parts →</a>
+    </dialog>
+  </main>
+  <footer class="wrap">
+    <span>Coursework demo · Sample prices · No real orders</span>
+    <a href="https://github.com/SenuraWaidyarathna/Autoparts-hub">View source ↗</a>
+  </footer>
+  <dialog id="cart" aria-labelledby="cart-title">
+    <form method="dialog" class="row">
+      <h2 id="cart-title">Your cart</h2>
+      <button autofocus>Close</button>
+    </form>
+    <div id="items"></div>
+    <p class="row" aria-live="polite">Total <strong id="total"></strong></p>
+    <button class="cta" id="review">Review demo order</button>
+    <p id="receipt" role="status"></p>
+  </dialog>
+  <p id="notice" role="status"></p>
+  <p id="storage-warning" hidden>Cart storage is unavailable. Changes last only on this page.</p>
 </body>
 </html>

@@ -1,133 +1,52 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Admin Dashboard</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            background-color: #f4f7f6;
-            color: #333;
-        }
-        .container {
-            display: flex;
-        }
-        .sidebar {
-            width: 250px;
-            background-color: #2c3e50;
-            color: #ecf0f1;
-            padding: 20px;
-            height: 100vh;
-            position: fixed;
-            top: 0;
-            left: 0;
-            box-shadow: 2px 0 5px rgba(0,0,0,0.1);
-        }
-        .sidebar h2 {
-            text-align: center;
-            margin-bottom: 30px;
-            color: #3498db;
-        }
-        .sidebar ul {
-            list-style: none;
-            padding: 0;
-        }
-        .sidebar ul li {
-            margin-bottom: 10px;
-        }
-        .sidebar ul li a {
-            color: #ecf0f1;
-            text-decoration: none;
-            display: block;
-            padding: 10px;
-            border-radius: 5px;
-            transition: background-color 0.3s;
-        }
-        .sidebar ul li a:hover {
-            background-color: #34495e;
-        }
-        .main-content {
-            margin-left: 250px;
-            padding: 40px;
-            width: calc(100% - 250px);
-        }
-        .header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 30px;
-        }
-        .header h1 {
-            color: #2c3e50;
-        }
-        .card-container {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 20px;
-        }
-        .card {
-            background-color: #fff;
-            padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-            text-align: center;
-        }
-        .card h3 {
-            margin-top: 0;
-            color: #3498db;
-        }
-        .card p {
-            font-size: 2em;
-            font-weight: bold;
-            margin: 10px 0 0;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AutoParts Hub • Dashboard. A student-built auto parts storefront demo with sample LKR prices.">
+  <title>Dashboard · AutoParts Hub</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="script.js"></script>
 </head>
 <body>
-
-<div class="container">
-    <div class="sidebar">
-        <h2>Admin Panel</h2>
-        <ul>
-            <li><a href="#">Dashboard</a></li>
-            <li><a href="#">Products</a></li>
-            <li><a href="#">Orders</a></li>
-            <li><a href="#">Customers</a></li>
-            <li><a href="#">Settings</a></li>
-            <li><a href="#">Logout</a></li>
-        </ul>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="logo" href="index.html"><i aria-hidden="true"></i>AutoParts<span>Hub</span></a>
+      <nav aria-label="Site">
+        <a href="index.html">Home</a>
+        <a href="parts.html">Parts</a>
+        <a href="brands.html">Brands</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin.html" aria-current="page">Dashboard</a>
+      </nav>
+      <button id="open-cart" aria-haspopup="dialog">Cart <b id="count">0</b></button>
     </div>
-    <div class="main-content">
-        <div class="header">
-            <h1>Dashboard</h1>
-            <div class="user-info">
-                <span>Welcome, Admin</span>
-            </div>
-        </div>
-        <div class="card-container">
-            <div class="card">
-                <h3>Total Products</h3>
-                <p>150</p>
-            </div>
-            <div class="card">
-                <h3>Pending Orders</h3>
-                <p>25</p>
-            </div>
-            <div class="card">
-                <h3>Revenue</h3>
-                <p>Rs.1,250,000</p>
-            </div>
-            <div class="card">
-                <h3>New Customers</h3>
-                <p>12</p>
-            </div>
-        </div>
-
-        <h2 style="margin-top: 40px;">Recent Orders</h2>
-        </div>
-</div>
-
+  </header>
+  <main class="wrap" id="main">
+    <noscript>Enable JavaScript and use the local server described in the README to browse the catalogue.</noscript>
+    <p class="eyebrow">Demo dashboard / 04</p>
+    <h1>Catalogue overview</h1>
+    <p>These figures come from the sample catalogue and your browser cart. No sign-in, customer records or real orders.</p>
+    <div class="grid" id="overview"></div>
+    <h2>Parts by category</h2>
+    <div class="panel" id="breakdown"></div>
+  </main>
+  <footer class="wrap">
+    <span>Coursework demo · Sample prices · No real orders</span>
+    <a href="https://github.com/SenuraWaidyarathna/Autoparts-hub">View source ↗</a>
+  </footer>
+  <dialog id="cart" aria-labelledby="cart-title">
+    <form method="dialog" class="row">
+      <h2 id="cart-title">Your cart</h2>
+      <button autofocus>Close</button>
+    </form>
+    <div id="items"></div>
+    <p class="row" aria-live="polite">Total <strong id="total"></strong></p>
+    <button class="cta" id="review">Review demo order</button>
+    <p id="receipt" role="status"></p>
+  </dialog>
+  <p id="notice" role="status"></p>
+  <p id="storage-warning" hidden>Cart storage is unavailable. Changes last only on this page.</p>
 </body>
 </html>

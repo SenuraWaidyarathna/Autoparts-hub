@@ -1,42 +1,38 @@
-# 🚗 AutoParts Hub
+# AutoParts Hub
 
-A responsive multi-page e-commerce website concept for an auto parts retailer, built as part of my Web Application Development (WAD) coursework.
+A five-page storefront for browsing auto parts, comparing sample prices in Sri Lankan rupees and building a parts list. This started as my Web Application Development coursework at SLIIT City Uni.
 
-## 🔍 Overview
-AutoParts Hub is a front-end web application that simulates an online auto parts store — allowing users to browse parts, explore trusted car brands, and get in touch, with an admin dashboard for managing store operations.
+**Vanilla JavaScript · HTML · CSS · Node.js test runner**  
+No package installation, database, credentials or third-party scripts required.
 
-## ✨ Features
-- **Home, Parts, Brands, and Contact pages** with consistent responsive navigation
-- **Shopping cart system** with add/remove functionality (persisted via localStorage)
-- **Login modal** for user authentication UI
-- **Brand showcase** with interactive modal popups for each car brand
-- **Admin Dashboard** with stats cards (products, orders, revenue, customers) and a sidebar navigation layout
-- **Fully responsive design** using Tailwind CSS with a custom mobile menu
+## Try the cart
 
-## 🛠️ Tech Stack
-- HTML5
-- CSS3 (custom styles + Tailwind CSS via CDN)
-- JavaScript (vanilla, DOM manipulation, localStorage)
-- Font Awesome (icons)
+1. Start a local server from the repository root with `python -m http.server 8000 --bind 127.0.0.1`. On Windows, `py` can replace `python`.
+2. Open [the local storefront](http://127.0.0.1:8000/). ES modules need an HTTP server.
+3. Go to **Parts**, search for **OEM oil filter** and add it twice. The cart should show **2 units · LKR 9,200**.
+4. Visit **Brands** and reload. The cart should still contain both items if browser storage is available.
+5. Remove the filter. The total should return to **LKR 0**.
 
-## 📂 Pages
-| Page | Description |
-|------|-------------|
-| `index.html` | Homepage |
-| `parts.html` | Browse auto parts |
-| `brands.html` | Browse car brands with modal details |
-| `contact.html` | Contact form |
-| `admin.html` | Admin dashboard |
+## What changed after the first version
 
-## 🚀 How to Run
-1. Clone or download this repository
-2. Open `index.html` in your browser — no build steps or server required
+| Problem | Decision | How to check |
+| --- | --- | --- |
+| Some buttons stored a different price from the one shown | Card and cart use the same integer LKR price | Compare the oil filter card and subtotal |
+| Two timing belts shared a name | Each catalogue entry has a permanent SKU | Add both belts, then remove just one |
+| A missing cart container stopped JavaScript on other pages | All pages share a cart and initialise only their own features | Open a brand dialog, then check the cart |
+| Search ran only after a menu click | Attach the search handler directly to the filter form | Search by SKU immediately after loading Parts |
 
-## 📸 Screenshots
-<img width="1917" height="980" alt="image" src="https://github.com/user-attachments/assets/6eb4a536-6d52-48e3-a308-67b671dac919" />
-<img width="1917" height="986" alt="image" src="https://github.com/user-attachments/assets/0536a69e-abe5-4294-b144-2aabc0375eea" />
-<img width="1917" height="983" alt="image" src="https://github.com/user-attachments/assets/ac03f312-017e-495b-863f-e4c095686c14" />
+[Catalogue](catalogue.js) → [Search, cart and totals](store.js) → [Page interactions](script.js) · [Regression tests](store.test.mjs)
 
+## Run the checks
 
-## 📖 About This Project
-Built as a coursework project for Web Application Development, focused on practicing responsive layout design, DOM manipulation, and front-end e-commerce UX patterns.
+With Node.js 22 or later, run `npm test`. The suite checks SKU integrity, prices, quantities, malformed storage, sorting, filtering and the shared HTML controls. It does not simulate a full browser.
+
+For a browser check, use the keyboard to open and dismiss both dialogs with Escape. Try a narrow viewport, a search with no matches and a browser with storage disabled. Confirm that the dashboard totals update after removing a line.
+
+## Scope and limitations
+
+- **51 sample SKUs** across eight categories. Prices and model examples are illustrative. The demo makes no fitment guarantees.
+- **Contact** previews an enquiry locally. **Dashboard** summarises the catalogue and the current cart. No messages, orders or payments are sent.
+- The cart stores only SKU and quantity pairs. The older name-based cart is ignored because a name can refer to multiple parts. Clearing site storage clears the cart.
+- A production store would need server-side pricing, inventory and order validation. Browser storage is only a convenience for this demo.

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 -202 480 404" fill="none">
+  <defs>
+    <linearGradient id="steel" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".31" stop-color="#849596"/><stop offset=".55" stop-color="#edfffa"/><stop offset=".8" stop-color="#637779"/><stop offset="1" stop-color="#e8f3f1"/></linearGradient>
+    <linearGradient id="hub" x2=".2" y2="1"><stop stop-color="#819597"/><stop offset=".5" stop-color="#364647"/><stop offset="1" stop-color="#172528"/></linearGradient>
+    <g id="vents" fill="#192a2e">
+      <circle cx="0" cy="-145" r="4"/><circle cx="5" cy="-128" r="4"/><circle cx="15" cy="-111" r="4"/>
+      <path d="M24 -149 Q21 -127 44 -95" fill="none" stroke="#465859" stroke-width="3"/>
+    </g>
+    <g id="bolt"><circle cy="-59" r="11" fill="url(#steel)"/><circle cy="-59" r="8" fill="#0b1618"/></g>
+  </defs>
+  <g stroke="#bdf66a" opacity=".48" stroke-width=".9">
+    <circle r="186" stroke-dasharray="2 5"/><circle r="176"/>
+    <path d="M-230 0H230M0 -202V202M-186 -16V16M186 -16V16M-16 186H16M-16 -186H16"/>
+  </g>
+  <circle r="161" fill="#192b2e" stroke="#8fa6a4" stroke-width="3"/>
+  <circle r="155" fill="url(#steel)"/>
+  <circle r="126" stroke="#1f3939" opacity=".3" stroke-width="49" stroke-dasharray="1 3"/>
+  <circle r="151" stroke="#ebffee"/><circle r="102" stroke="#627371"/>
+  <use href="#vents" transform="rotate(0)"/>
+  <use href="#vents" transform="rotate(20)"/>
+  <use href="#vents" transform="rotate(40)"/>
+  <use href="#vents" transform="rotate(60)"/>
+  <use href="#vents" transform="rotate(80)"/>
+  <use href="#vents" transform="rotate(100)"/>
+  <use href="#vents" transform="rotate(120)"/>
+  <use href="#vents" transform="rotate(140)"/>
+  <use href="#vents" transform="rotate(160)"/>
+  <use href="#vents" transform="rotate(180)"/>
+  <use href="#vents" transform="rotate(200)"/>
+  <use href="#vents" transform="rotate(220)"/>
+  <use href="#vents" transform="rotate(240)"/>
+  <use href="#vents" transform="rotate(260)"/>
+  <use href="#vents" transform="rotate(280)"/>
+  <use href="#vents" transform="rotate(300)"/>
+  <use href="#vents" transform="rotate(320)"/>
+  <use href="#vents" transform="rotate(340)"/>
+  <circle r="91" fill="url(#hub)" stroke="#293f42" stroke-width="6"/>
+  <circle r="78" stroke="#cdddda" stroke-width="2"/>
+  <circle r="36" fill="#101e20" stroke="url(#steel)" stroke-width="7"/>
+  <use href="#bolt" transform="rotate(0)"/>
+  <use href="#bolt" transform="rotate(72)"/>
+  <use href="#bolt" transform="rotate(144)"/>
+  <use href="#bolt" transform="rotate(216)"/>
+  <use href="#bolt" transform="rotate(288)"/>
+  <path d="M103 -139Q165 -108 175 -19L137 -11Q125 -69 80 -94Z" fill="#bdfa65" stroke="#0f2320" stroke-width="3"/>
+  <path d="M109 -125Q147 -102 162 -31" stroke="#629037" stroke-width="4"/>
+</svg>
